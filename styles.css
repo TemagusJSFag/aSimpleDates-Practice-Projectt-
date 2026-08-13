@@ -1,0 +1,126 @@
+html, body {
+margin: 0 auto;
+display: flex;
+flex-direction: column;
+align-items: center;
+background-color: #181d21 ;
+height: 100%;
+}
+
+body {
+width: 100%;
+max-width: 1200px;
+font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    text-align: center;
+    padding: 0 15px;
+    color: #fffcfc;
+    margin-top: 70px;
+}
+
+.template {
+    width: 90%;
+    max-width: 700px;
+    box-sizing: border-box;
+
+    position: relative;
+    top: 10px;
+    background-color: #ede7e7;
+    margin-top: 15px;
+    width: clamp(290px, 90%, 700px);
+    min-height: clamp(200px, 40vh, 280px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(20px, 5vw, 40px);
+    gap: clamp(20px, 8vw, 80px);
+    border-radius: 10px;
+    letter-spacing: 3%;
+    padding-bottom: 30px;
+}
+
+.time {
+    font-size: clamp(32px, 5vw, 48px);
+    text-align: center;
+    font-weight: 600;
+    width: 100%;
+}
+
+:root > .btn1 {
+    color-scheme: light dark;
+}
+
+:root > .btn2 {
+    color-scheme: light dark;
+}
+
+:root > .btn3 {
+    color-scheme: light dark;
+}
+
+
+.btn {
+    padding: clamp(10px, 2vh, 15px) clamp(15px, 4vw, 40px);
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: clamp(14px, 2vw, 18px);
+}
+
+.btns {
+    display: flex;
+    gap: clamp(10px, 8vw, 80px);
+    flex-wrap: nowrap;
+    justify-content: space-between;
+
+}
+
+.btn1 {
+    background-color: rgb(0, 72, 255);
+
+}
+
+.btn1:hover {
+    background-color: rgb(9, 52, 163);
+    background-color: light-dark(rgb(9, 52, 163) #fffcfc);
+    color: #fffcfc;
+    color: light-dark(rgb(9, 52, 163) #fffcfc);
+    transition: 0.25s;
+}
+
+.btn2 {
+    background-color: rgb(248, 18, 10);
+}
+
+.btn2:hover {
+    background-color: rgb(152, 10, 10);
+    background-color: light-dark(rgb(9, 52, 163) #fffcfc);
+    color: #fffcfc;
+    color: light-dark(rgb(9, 52, 163) #fffcfc);
+    transition: 0.25s;
+}
+
+.btn3 {
+    background-color: rgb(30, 182, 7);
+}
+
+.btn3:hover {
+    background-color: rgb(11, 113, 43);
+    background-color: light-dark(rgb(9, 52, 163) #fffcfc);
+    color: #fffcfc;
+    color: light-dark(rgb(9, 52, 163) #fffcfc);
+    transition: 0.25s;
+}
+
+.btn:active {
+    transform: scale(0.96);
+    transition: 0ms;
+}
+
